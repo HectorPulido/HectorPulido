@@ -46,9 +46,9 @@ We are a couple of indie developers who love to create video games. We love game
 
 
 ## Latest videos 📺
-<p align="center"><a href="https://www.youtube.com/watch?v=7nMxSL00lTY" target="blank"><img                 align="center" width="200px" src="https://img.youtube.com/vi/7nMxSL00lTY/0.jpg"/></a>&nbsp;&nbsp;
+<p align="center"><a href="https://www.youtube.com/watch?v=6Gp3ZTjhNhA" target="blank"><img                 align="center" width="200px" src="https://img.youtube.com/vi/6Gp3ZTjhNhA/0.jpg"/></a>&nbsp;&nbsp;
+<a href="https://www.youtube.com/watch?v=7nMxSL00lTY" target="blank"><img                 align="center" width="200px" src="https://img.youtube.com/vi/7nMxSL00lTY/0.jpg"/></a>&nbsp;&nbsp;
 <a href="https://www.youtube.com/watch?v=SyOWwgORJDg" target="blank"><img                 align="center" width="200px" src="https://img.youtube.com/vi/SyOWwgORJDg/0.jpg"/></a>&nbsp;&nbsp;
-<a href="https://www.youtube.com/watch?v=t1nisJETVyg" target="blank"><img                 align="center" width="200px" src="https://img.youtube.com/vi/t1nisJETVyg/0.jpg"/></a>&nbsp;&nbsp;
 </p>
 
 
